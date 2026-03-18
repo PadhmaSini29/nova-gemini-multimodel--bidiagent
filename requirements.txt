@@ -1,0 +1,3 @@
+strands-agents[bidi,bidi-io,bidi-gemini]
+boto3
+python-dotenv
